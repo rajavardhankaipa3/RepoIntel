@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+google-genai
+python-dotenv
+pydantic
+pydantic-settings
+networkx
+scikit-learn
+numpy
+python-multipart
+pytest
+httpx
+requests
+pandas
+plotly
